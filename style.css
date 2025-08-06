@@ -1,0 +1,91 @@
+body{
+    background-color: whitesmoke;
+}
+
+/* .centre{
+   margin: auto;
+   border: 3px solid transparent;
+   padding: 10px;
+} */
+
+.border2{
+    border: 1px solid whitesmoke;
+    width: 400px;
+    height: 80px;
+
+}
+
+h1{
+     text-align: center;
+     font-family: "Inter", sans-serif;
+     color: rgb(1, 1, 252);
+     font-size: 50px;
+     margin: 0;
+     padding: 10px;
+}
+
+h2{
+     font-family: "Inter", sans-serif;
+     font-size: 20px;
+     font-weight: 500;
+     text-align: center;
+}
+
+.border{
+    border: 1px solid transparent;
+    background-color: white;
+    height: 320px;
+    border-radius: 8px;
+    width: 400px;
+    margin: auto;
+    text-align: center;
+    }
+
+input{
+    width:350px;
+    height: 40px;
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 5px;
+    font-size: 20px;
+
+}
+
+input:hover{
+    transition: calc(.4s);
+    border: 2px solid rgb(0, 0, 255);
+}
+
+button{
+    width: 368px;
+    height: 40px;
+    border: 1px solid rgb(60, 60, 180);
+    border-radius: 5px;
+    color: white;
+    background-color: rgb(60, 60, 180);
+    padding: 0px;
+    margin: 5px;
+    font-size: 15px;
+     font-family: "Inter", sans-serif;
+}
+
+button:hover{
+    transition:calc(.8s);
+    background-color: rgb(2, 2, 254);
+}
+
+a{
+    color: rgba(60, 60, 180, 0.667);
+}
+
+a:link{
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+    transition: calc(.9s);
+    color: rgb(2, 2, 254);
+}
+
